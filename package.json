@@ -1,0 +1,13 @@
+{
+  "name": "panic-shot",
+  "version": "1.0.0",
+  "description": "Jogo multiplayer 2D com mecânica de paranoia e armas de fogo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
